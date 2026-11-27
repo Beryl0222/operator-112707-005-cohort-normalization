@@ -1,0 +1,148 @@
+{
+  "group_ids": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "step": "trial-a/8",
+  "epsilon": 0.002,
+  "old_weight": 0.9,
+  "workspace": 2560,
+  "long_profile": {
+    "workspace": 786432,
+    "spool": 4194304,
+    "groups": 7,
+    "worker_spans": [
+      [
+        0,
+        38000
+      ],
+      [
+        38000,
+        39400
+      ],
+      [
+        39400,
+        40000
+      ]
+    ],
+    "masked_feature": 23,
+    "mask_row_modulus": 31
+  },
+  "events": [
+    {
+      "op": "submit",
+      "worker": 0,
+      "rev": 0
+    },
+    {
+      "op": "submit",
+      "worker": 1,
+      "rev": 0
+    },
+    {
+      "op": "submit",
+      "worker": 2,
+      "rev": 0
+    },
+    {
+      "op": "forward",
+      "workers": [
+        0,
+        1
+      ]
+    },
+    {
+      "op": "adjoint",
+      "worker": 0,
+      "version": "initial"
+    },
+    {
+      "op": "replace",
+      "worker": 2,
+      "rev": 1,
+      "data": "revised",
+      "mask": "mask_revised"
+    },
+    {
+      "op": "infer"
+    },
+    {
+      "op": "adjoint",
+      "worker": 1,
+      "version": "initial"
+    },
+    {
+      "op": "forward",
+      "workers": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "op": "adjoint",
+      "worker": 2,
+      "version": "revised",
+      "zero": true
+    },
+    {
+      "op": "adjoint",
+      "worker": 0,
+      "version": "revised"
+    },
+    {
+      "op": "commit"
+    },
+    {
+      "op": "adjoint",
+      "worker": 1,
+      "version": "revised"
+    },
+    {
+      "op": "commit"
+    },
+    {
+      "op": "infer"
+    }
+  ]
+}
