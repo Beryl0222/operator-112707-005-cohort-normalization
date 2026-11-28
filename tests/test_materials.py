@@ -1,7 +1,13 @@
 """核对演练输入的交换格式、张量关系和访问方式。"""
+import sys
 import unittest
+from pathlib import Path
 
 import numpy as np
+
+_ROOT = Path(__file__).resolve().parent.parent
+if str(_ROOT) not in sys.path:  # 兼容 python -I（隔离模式不自动加入脚本目录）
+    sys.path.insert(0, str(_ROOT))
 from inspect_materials import read_materials
 
 

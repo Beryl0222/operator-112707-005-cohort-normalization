@@ -1,0 +1,63 @@
+{
+  "workspace_peak_bytes": 14784,
+  "workspace_budget_bytes": 786432,
+  "spool_budget_bytes": 4194304,
+  "counts_min": 5529,
+  "empty_group_features": [
+    [
+      0,
+      23
+    ],
+    [
+      1,
+      23
+    ],
+    [
+      2,
+      23
+    ],
+    [
+      3,
+      23
+    ],
+    [
+      4,
+      23
+    ],
+    [
+      5,
+      23
+    ],
+    [
+      6,
+      23
+    ]
+  ],
+  "forward_max_abs": 4.975355625152588,
+  "forward_max_diff_rebucket": 2.9103830456733704e-11,
+  "dx_max_diff_rebucket": 5.960464477539063e-08,
+  "dgamma_head": [
+    133.60850524902344,
+    -78.31944274902344,
+    -70.37822723388672
+  ],
+  "dbeta_head": [
+    214.97740173339844,
+    15.677504539489746,
+    317.875
+  ],
+  "running_mean_head": [
+    998.1992797851562,
+    998.1981811523438,
+    998.203125
+  ],
+  "running_var_head": [
+    1.0051578283309937,
+    1.002648115158081,
+    1.0003939867019653
+  ],
+  "inference_accepted": {
+    "step": "trial-a/8/long",
+    "version": "initial"
+  }
+}
